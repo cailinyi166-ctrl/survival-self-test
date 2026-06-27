@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>历史垃圾时间 · 生存自测</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.9/dist/chart.umd.min.js" defer></script>
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="site-header">
+        <button class="brand" type="button" data-action="home" aria-label="返回导图">
+          <span class="brand-mark" aria-hidden="true"></span>
+          <span>历史垃圾时间 · 生存自测</span>
+        </button>
+        <div class="mini-progress" id="miniProgress">载入中</div>
+      </header>
+
+      <main id="app" class="view-host" aria-live="polite"></main>
+    </div>
+
+    <noscript>
+      <div class="noscript">这个自测需要启用 JavaScript。</div>
+    </noscript>
+  </body>
+</html>
